@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Incident Alert</string>
+    <string name="listener_label">Incident Alert message reader</string>
+    <string name="accessibility_label">Incident Alert volume-key stop</string>
+    <string name="accessibility_description">Lets Incident Alert stop a ringing buzzer when you press a volume button. It only looks at volume key presses, and only acts on them while the buzzer is ringing. It does not read screen content.</string>
+</resources>
